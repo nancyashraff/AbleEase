@@ -1,0 +1,49 @@
+## Ignore Visual Studio temporary files, build results, and caches
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# App settings (DO NOT TRACK)
+appsettings.json
+appsettings.Development.json
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+AbleEaseUI/logs/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio cache files
+.vs/
+*.vsidx
+
+# Generated files
+*.dbmdl
+*.bak
+*.log
+*.ldf
+*.mdf
+
+# Others
+*.tmp
+*.temp
+*.cache
+*.zip
+*.tar
+*.gz
+
+logs/
+*.log
